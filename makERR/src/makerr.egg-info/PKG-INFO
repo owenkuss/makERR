@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: makerr
+Version: 0.1.0
+Summary: makERR — sector equity research report pipeline
+Requires-Python: >=3.10
+Requires-Dist: yfinance>=0.2
+Requires-Dist: python-docx>=1.1
+Requires-Dist: reportlab>=4.0
+Requires-Dist: scipy>=1.11
+Provides-Extra: bloomberg
+Requires-Dist: blpapi>=3.19; extra == "bloomberg"
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4; extra == "dev"
+Requires-Dist: hypothesis>=6.100; extra == "dev"
